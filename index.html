@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>逐帧 · 爆款拆解工作台</title><link rel="stylesheet" href="style.css"></head>
+<body>
+<header><div class="bar"><button class="brand" onclick="go('home')"><svg viewBox="0 0 40 40" fill="none"><rect width="40" height="40" rx="12" fill="#ff5235"/><path stroke="white" stroke-width="2.7" stroke-linecap="round" d="M10 13v14m5-18v22"/><path fill="white" d="M20 10 34 20 20 30Z"/></svg>逐帧 <span>爆款拆解台</span></button>
+<nav><button id="home" onclick="go('home')">找对标</button><button id="saved" onclick="go('saved')">对标账号</button><button id="queue" onclick="go('queue')">下载队列</button><button id="history" onclick="go('history')">我的拆解</button></nav>
+<div class="headTools"><button class="agentLink" onclick="connectDialog()" id="agentLabel">智能体连接</button><button class="black" onclick="upload()"><b>＋</b> 导入视频</button></div></div></header>
+<main>
+<section id="search">
+<div class="hero"><h1>从一个关键词，<em>找到对标<svg viewBox="0 0 220 16" preserveAspectRatio="none"><path d="M2 13Q97 -3 216 8Q101 6 9 16Z" fill="#ff5636"/></svg></em></h1>
+<p>从标题、正文和话题找到相关作品，再看谁在持续创作。</p></div>
+<form id="form"><div class="first"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="10" cy="10" r="7"/><path d="M15 15l6 6"/></svg><input id="q" maxlength="100" required placeholder="输入账号名称、赛道或选题关键词" autocomplete="off"><button class="primary">找对标 <span>→</span></button></div>
+<div class="second"><select id="platform" aria-label="搜索平台"><option value="all">全网 · 四个平台</option><option value="yt">YouTube</option><option value="bili">哔哩哔哩</option><option value="dy">抖音</option><option value="xhs">小红书</option></select><select id="mode" aria-label="检索方式"><option value="content">按内容找对标</option><option value="account">账号或链接</option></select><label for="focus">我的方向</label><input id="focus" maxlength="100" placeholder="可选，如 新手 / 低预算 / 实测" autocomplete="off"></div><div class="benchLine" id="benchLine"><label for="bench">参考账号</label><input id="bench" maxlength="60" placeholder="可选，填入一个样板作者，也可从主页指定"><small id="benchInfo"></small><button type="button" id="clearBench" hidden>清除</button></div></form>
+<div class="below"><button type="button" id="heatOpen" onclick="editHeat()">爆款门槛</button><button type="button" id="plugOpen" onclick="openScan()">Chrome 多词搜索</button><button type="button" id="siteButton" onclick="sitePanel()">登录原站</button><span id="statusText"></span><span>·</span><button onclick="settings()">数据源设置</button></div>
+</section>
+<section id="topics"><div class="row"><h2>从一个方向开始</h2><button class="faint" onclick="fresh()">换一组 ⟳</button></div><div class="grid" id="themes"></div></section>
+<section id="content"></section>
+</main>
+<dialog id="modal"></dialog><div id="toast" role="status" hidden></div>
+<script src="app.js"></script><script src="research.js"></script><script src="director.js"></script><script src="accounts.js"></script><script src="site-session.js"></script>
+</body></html>

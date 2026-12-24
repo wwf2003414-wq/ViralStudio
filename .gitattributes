@@ -1,0 +1,4 @@
+* text=auto
+*.cmd text eol=crlf
+speech/tokens.txt -text
+yamnet_class_map.csv -text

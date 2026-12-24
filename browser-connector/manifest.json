@@ -1,0 +1,29 @@
+{
+  "manifest_version": 3,
+  "name": "逐帧 · 本机搜索连接",
+  "version": "2.0.0",
+  "description": "按工作台勾选的关键词搜索抖音和小红书。读取作品公开互动数和作者主页近期视频。",
+  "action": {
+    "default_title": "连接到逐帧工作台"
+  },
+  "permissions": [
+    "scripting"
+  ],
+  "host_permissions": [
+    "https://www.douyin.com/*",
+    "https://www.xiaohongshu.com/*"
+  ],
+  "background": {
+    "service_worker": "worker.js"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "http://127.0.0.1:18761/bridge"
+      ],
+      "js": [
+        "bridge.js"
+      ]
+    }
+  ]
+}

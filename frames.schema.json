@@ -1,0 +1,55 @@
+{
+  "type": "object",
+  "properties": {
+    "shots": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "integer"
+          },
+          "stage": {
+            "type": "string"
+          },
+          "script": {
+            "type": "string"
+          },
+          "screen": {
+            "type": "string"
+          },
+          "logic": {
+            "type": "string"
+          },
+          "edit": {
+            "type": "string"
+          },
+          "sound": {
+            "type": "string"
+          },
+          "keep": {
+            "type": "array",
+            "items": {
+              "type": "integer"
+            }
+          }
+        },
+        "required": [
+          "id",
+          "stage",
+          "script",
+          "screen",
+          "logic",
+          "edit",
+          "sound",
+          "keep"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  "required": [
+    "shots"
+  ],
+  "additionalProperties": false
+}
